@@ -1,0 +1,1 @@
+Copyright Notice © 2015-2020 Kemimoto All Right Reserved
